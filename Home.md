@@ -1,4 +1,6 @@
-# Welcome to the DiveEvents wiki!
+# Welcome to the DiveEvents Wiki!
+
+Now serving all of your island diving event needs!
 
 ## [MVP Feature List](./MVP-Feature-List)
 
