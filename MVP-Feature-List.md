@@ -4,8 +4,9 @@
 
 ## 1. New account creation, log in, log out, and guest/demo login
    *  Users can sign up, log in, and log out
-   *  Users can't use certain features without logging in (like asking and answering questions)
-   *  Logged in users are directed to their home page which displays the top three most recent questions
+   *  Users can use a demo log in to test the features of the site
+   *  Logged in users are directed to events page with upcoming events and have access to events
+   *  Logged out users are directed to splash/home page
 
 ## 2. Hosting on Heroku
 
