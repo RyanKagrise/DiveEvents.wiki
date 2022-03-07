@@ -1,3 +1,9 @@
 # Welcome to the DiveEvents wiki!
 
 ## [MVP Feature List](./MVP-Feature-List)
+
+List of features needed for the minimum viable product, MVP!
+
+## [Database Schema](./Database-Schema)
+
+Schema of the application database!
