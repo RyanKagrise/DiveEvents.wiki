@@ -1,4 +1,4 @@
-# Welcome to the DiveEvents Wiki!
+# Welcome to the Dive Events Wiki!
 
 Now serving all of your island diving event needs!
 
