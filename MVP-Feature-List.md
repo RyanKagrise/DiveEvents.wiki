@@ -1,5 +1,5 @@
 # MVP List
-  Dive Events, an Eventbrite clone, is a website for users to find community scuba diving events, rsvp for events, and post events!
+  Dive Events, an Eventbrite clone, is a website for users to find community scuba diving events and post events!
 
 
 ## 1. New account creation, log in, log out, and guest/demo login
