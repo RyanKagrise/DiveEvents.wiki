@@ -1,1 +1,3 @@
-![DiveBrightFINALFORREAL](https://user-images.githubusercontent.com/93758028/157512607-460c29fd-9c24-4d80-904f-ea7ff27269c1.png)
+
+![DiveBright (2)](https://user-images.githubusercontent.com/93758028/158110962-5760afd5-8365-4426-8915-a3e3288e417c.png)
+
