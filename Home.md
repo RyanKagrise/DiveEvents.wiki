@@ -9,3 +9,7 @@ List of features needed for the minimum viable product, MVP!
 ## [Database Schema](./Database-Schema)
 
 Schema of the application database!
+
+## [README.md](./README.md)
+
+List of instructions for launching application!
